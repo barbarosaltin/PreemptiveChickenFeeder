@@ -1,10 +1,9 @@
 package feeder.TAVUK; // Simülasyonun ortak paketi.
 
-import java.awt.GraphicsEnvironment; // GÖRSEL-GRAFİK
-import javax.swing.SwingUtilities; // GÖRSEL-GRAFİK
-
 import feeder.gorselVeGrafik.ChickenSnapshot; // GÖRSEL-GRAFİK
 import feeder.gorselVeGrafik.SimulationView; // GÖRSEL-GRAFİK
+import java.awt.GraphicsEnvironment; // GÖRSEL-GRAFİK
+import javax.swing.SwingUtilities; // GÖRSEL-GRAFİK
 
 public final class SimulationClock { // Bütün tavuklar için saniyeleri ilerleten ortak saat. GÖRSEL-GRAFİK
     public static final int DURATION = 90; // Simülasyonun toplam saniye sayısı. GÖRSEL-GRAFİK

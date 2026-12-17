@@ -63,13 +63,14 @@ final class Chicken implements Runnable {
 
 
     private int earnedFullTime() {
-        return eaten * t / c; // yediği süreye göre kazandığı tokluk süresi
+        return (eaten * t / c); // yediği süreye göre kazandığı tokluk süresi
     }
 
 
 
     void leaveFeeder() { // yemliği bırakma metodu monitör cagırır ve tavuğu günceller
         hungerLeft = s; 
+        fullLeft = earnedFullTime(); //T yemlikten çıkarken yediği kadar tokluk süresi kazanır
         eaten = 0; 
         if (fullLeft > 0) {  
             state = ChickenState.FULL;

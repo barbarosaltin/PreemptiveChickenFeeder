@@ -16,12 +16,12 @@ final class SaturationGraph extends JPanel { // GÖRSEL-GRAFİK
     private static final Color AXIS_COLOR = new Color(0x344154); // GÖRSEL-GRAFİK
     private static final Color GRID_COLOR = new Color(0xDFE5ED); // GÖRSEL-GRAFİK
     private static final Color ZERO_COLOR = new Color(0x9AA9BD); // GÖRSEL-GRAFİK
-    private static final Color[] LINE_COLORS = { // GÖRSEL-GRAFİK
-        new Color(0x1565C0), new Color(0xCF3028), new Color(0x12824C), // GÖRSEL-GRAFİK
-        new Color(0x8135B0), new Color(0xA95700), new Color(0x007E87), // GÖRSEL-GRAFİK
-        new Color(0xBC2975), new Color(0x566414), new Color(0x694031), // GÖRSEL-GRAFİK
-        new Color(0x354881) // GÖRSEL-GRAFİK
-    }; // GÖRSEL-GRAFİK
+    private static final Color[] LINE_COLORS = { //G
+        new Color(0x0057B8), new Color(0xD62828), new Color(0x008F5A), //G
+        new Color(0x7B2CBF), new Color(0xE67700), new Color(0x007C91), //G
+        new Color(0xB00063), new Color(0x625B00), new Color(0x9A3412), //G
+        new Color(0x343A40) //G
+    }; //G
     private static final int LEGEND_ROW_HEIGHT = 24; // GÖRSEL-GRAFİK
     private final int[] chickenIds; // GÖRSEL-GRAFİK
     private final double[][] history; // GÖRSEL-GRAFİK
